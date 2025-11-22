@@ -1,0 +1,187 @@
+
+<head>
+
+    <title>Jornal do Bairro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f4ff, #dce6ff);
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            animation: slideDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1e3c72;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: white;
+            background-color: #1e3c72;
+            padding: 8px 15px;
+            border-radius: 30px;
+            transform: scale(1.1);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 10px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        article {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.4s;
+        }
+
+        article:hover {
+            transform: translateY(-10px);
+        }
+
+        article h2 {
+            margin-bottom: 10px;
+            color: #2a5298;
+            transition: transform 0.3s;
+        }
+
+        article h2:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        article p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        
+        .noticia-link {
+            display: inline-block;
+            margin-top: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .noticia-link:link {
+            color: #1e88e5;
+        }
+
+        .noticia-link:visited {
+            color: purple;
+        }
+
+        .noticia-link:hover {
+            color: #e53935;
+        }
+
+        .video {
+            margin-top: 10px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e3c72;
+            color: white;
+            margin-top: 30px;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jornal do Bairro</h1>
+    <p>Fique por dentro das notícias locais</p>
+</header>
+
+<nav>
+    <a href="#saude">Saúde</a>
+    <a href="#esporte">Esportes</a>
+    <a href="#educacao">Educação</a>
+    <a href="#comunidade">Comunidade</a>
+</nav>
+
+<main>
+
+<article id="esporte">
+    <h2>Final do Campeonato de Várzea emociona moradores</h2>
+    <p>O campo do bairro ficou lotado para a grande final do campeonato local, reunindo famílias e torcedores em uma manhã cheia de emoção.</p>
+
+    <div class="video">
+        <iframe width="100%" height="200" src="https://www.youtube.com/embed/_fDqBeK2P3Q" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <a class="noticia-link" href="https://ge.globo.com" target="_blank">Leia mais no Globo Esporte</a>
+</article>
+
+<article id="saude">
+    <h2>Posto de Saúde amplia horário de atendimento</h2>
+    <p>O posto central agora atende até às 20h para melhor atender a população e reduzir filas.</p>
+    <a class="noticia-link" href="https://www.saude.gov.br" target="_blank">Mais informações no site oficial</a>
+</article>
+
+<article id="educacao">
+    <h2>Escola do bairro promove feira cultural</h2>
+    <p>Alunos apresentaram trabalhos artísticos e históricos, valorizando a cultura local.</p>
+    <a class="noticia-link" href="https://www.todamateria.com.br" target="_blank">Conteúdos educativos</a>
+</article>
+
+</main>
+
+<footer>
+    <p>Jornal do Bairro - Projeto Escolar © 2025</p>
+</footer>
+
+</body>
+</html>
